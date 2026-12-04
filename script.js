@@ -36,6 +36,20 @@ function sortear() {
     } else {
       boton.disabled = true;
       boton.innerText = "Sortear Turnos";
+      document.getElementById("estado-ronda").innerText = "sorteo completado";
+      document.getElementById("btn-nueva-ronda").style.display = "inline-block";
     }
   }, 1500);
+}
+
+function nuevaRonda() {
+  pendientes = equipos.slice();
+  document.getElementById("lista-turnos").innerHTML = "";
+  document.getElementById("estado-ronda").innerText = "La ronda se ah reinicidao lo puse para que quede claro";
+
+  let boton = document.getElementById("btn-sortear");
+  boton.disabled = false;
+  boton.innerText = "Sortear Turnos";
+
+  document.getElementById("btn-nueva-ronda").style.display = "none";
 }
