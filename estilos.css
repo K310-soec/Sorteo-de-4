@@ -1,0 +1,27 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: rgb(179, 248, 177);
+  margin: 30px;
+}
+
+button {
+  padding: 8px 15px;
+  cursor: pointer;
+}
+
+.animando {
+  background-color: orange;
+  color: black;
+  animation: parpadeo 0.4s infinite alternate;
+}
+
+@keyframes parpadeo {
+  from {
+    opacity: 1;
+    transform: scale(1);
+  }
+  to {
+    opacity: 0.5;
+    transform: scale(1.05);
+  }
+}
